@@ -34,7 +34,7 @@ We do not collect payment information, voice recordings, your real name, contact
 - Improving the service (learning whether the ritual becomes a habit) — the device identifier and usage events: collected automatically while you use the App and kept while they remain useful for this purpose.
 - Fixing crashes — device model, OS and app version, and the stack trace at the time of a crash: collected automatically when a crash happens and kept while needed to fix it.
 - Answering your messages — your email address and message: collected when you email us and deleted promptly once handled (unless a law requires us to keep it).
-- In-app requests (“Ask the Developer” in Settings) — the request you write, app and OS version, device model, language setting and a random per-install tag: collected only when you tap Send, delivered to our mailbox, and deleted promptly once handled. We do not receive your name or contact details.
+- In-app requests (“Ask the Developer” in Settings) — the request you write, app and OS version, device model, language setting and a random per-install tag: collected only when you tap Send, delivered to our mailbox, and deleted promptly once handled. If the developer replies, the reply, the request number and a hash of a random per-install key (so the reply reaches only this device) are kept on our server (Cloudflare) for 30 days, then deleted. The request you wrote is not kept on the server. We do not receive your name or contact details.
 
 ## 4. What stays on your device
 
