@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Effective: November 6, 2026 (revised the same day for the consent screen)** · **Previous version: effective November 3, 2026**
+**Effective: November 26, 2026 (Day-fit suggestions added)** · **Previous version: effective November 6, 2026**
 
 > This policy is also published at https://getcasting.app/privacy/ — operated by CheonJiIn (천지인).
 
@@ -44,6 +44,7 @@ The following never leaves your iPhone and we cannot see it.
 - Voice: the microphone is used only when you choose “Out loud” to say a line instead of typing it; Apple’s on-device dictation turns it into text on the device. We do not record, store or transmit your voice. The dictated text joins your ritual record just like typed text.
 - Pausing before an app opens (Screen Time, optional): if you turn it on in Settings → “Before an app opens” and pick apps, the App uses Apple’s Screen Time (Family Controls) permission to show a short breathing screen in front of them. Apple handles the chosen apps and their usage only on the device; we cannot see which apps you chose or how you use them.
 - Calendar (optional): if you allow it, only the titles of upcoming events are read on the device to show your day; nothing is transmitted.
+- Day-fit suggestions (optional): if you turn it on, the App uses your device’s Location Services to record the places you stay and when you arrive and leave, only on your iPhone, and from that estimates your home, work, frequent places and usual times on the device to send the day’s notifications. Visit records are deleted after 21 days, and neither the records nor the estimates are sent to us or to any third party. You can erase what was learned or turn the feature off at any time on the App’s “Day-fit suggestions” screen, and withdraw location permission in your device settings. Deleting the App deletes them too.
 
 ## 5. Saved affirmations — your private iCloud
 
