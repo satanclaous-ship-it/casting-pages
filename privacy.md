@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Effective: November 26, 2026 (Day-fit suggestions added)** · **Previous version: effective November 6, 2026**
+**Effective: November 29, 2026 (deep-session listening records added)** · **Previous version: effective November 26, 2026**
 
 > This policy is also published at https://getcasting.app/privacy/ — operated by CheonJiIn (천지인).
 
@@ -29,6 +29,7 @@ We do not collect payment information, voice recordings, your real name, contact
 
 - Providing alarms and the ritual — alarm settings and ritual progress and completion history: stored on your iPhone. What is listed under “Belief finder and ritual records” below is also kept on our server.
 - Belief finder and ritual records (section 8) — your nickname, record id, the answers you choose or write in “Clearing the unconscious” (the scene, where you feel it in the body, feelings, the old and the new belief, and similar), and what you choose or write in the morning and evening rituals (how you felt before and after, today’s action, what you write looking back on the day, and similar): sent to our server when you finish the belief finder and when you finish a morning or evening ritual. Used to make suggestions and guidance that fit you and to improve the service; kept while we provide the service and deleted when you ask.
+- Deep-session listening records — your nickname, record id, which deep session you opened and when, where you opened it from (Home, the Belief tab and similar), how long you listened and where it stopped (in seconds), whether you listened to the end, and the app version: sent to our server when you open a deep session, when it plays to its end, and when you close it or leave the App (if the App was closed, the next time it opens). They contain nothing you wrote and no voice. Used to make guidance that fits you and to improve the service; kept while we provide the service and deleted when you ask.
 - Making AI suggestions (section 8) — the parts of those answers and records a suggestion needs: sent to Anthropic from the screens that make suggestions; our server only relays the request.
 - The Galaxy (section 9) — your nickname, the lines you post, reactions, and report/block records: sent when you post or tap, and kept until you take a post down or ask us to delete it.
 - Improving the service (learning whether the ritual becomes a habit) — the device identifier and usage events: collected automatically while you use the App and kept while they remain useful for this purpose.
@@ -93,13 +94,13 @@ We use the providers below to run the service and do not give personal informati
 
 - Supabase — stores the device identifier and usage events and serves affirmation content. Storage region: Australia (Sydney). Sent over an encrypted connection while you use the App.
 - Sentry — crash diagnostics (device model, OS and app version, stack trace). Processing region: United States. Sent over an encrypted connection when a crash happens.
-- Cloudflare — serves the Site, relays in-app requests as email, stores belief finder and ritual records and Galaxy posts (Workers · KV), and relays AI suggestion requests. Processed on its global network over encrypted connections.
+- Cloudflare — serves the Site, relays in-app requests as email, stores belief finder and ritual records, deep-session listening records and Galaxy posts (Workers · KV), and relays AI suggestion requests. Processed on its global network over encrypted connections.
 - Apple (iCloud/CloudKit, Screen Time) — stores saved affirmations and runs the breathing screen under Apple’s own privacy policy; we cannot access that data.
 - Anthropic, PBC — processes the text used to make suggestions in “Clearing the unconscious” and the rituals (section 8), and text entered in our web prototypes. Processing region: United States. Sent over an encrypted connection when a suggestion is made.
 
 ## 12. Retention and deletion
 
-Usage events are kept while they remain useful for the purposes above. Belief finder and ritual records and Galaxy posts are kept while we provide the service. If you ask us to delete your data, we will irreversibly delete it where we can identify it, within 30 days. Because there is no account system, we may ask for your record id (at the bottom of “My day” → “Belief” → “Edit my sentences”) or your nickname to find it.
+Usage events are kept while they remain useful for the purposes above. Belief finder and ritual records, deep-session listening records and Galaxy posts are kept while we provide the service. If you ask us to delete your data, we will irreversibly delete it where we can identify it, within 30 days. Because there is no account system, we may ask for your record id (at the bottom of “My day” → “Belief” → “Edit my sentences”) or your nickname to find it.
 
 ## 13. Your rights and how to use them
 
